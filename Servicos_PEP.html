@@ -1,0 +1,129 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Untitled Document</title>
+	<style>
+    body {
+
+      margin: 20px;
+      padding: 20px;
+	border:double;
+	border-color: darksalmon;
+		}
+	h1 {text-align:center;
+	font-family: "Helvetica";
+	font-style: normal;
+		font-size: 50px;
+		color:
+	
+}
+p {text-align: justify;
+	font-family: "Helvetica";
+	font-size: 20px;
+}
+h2 {text-align: center;
+color:cadetblue;
+font-family: "Helvetica"
+}
+h3 {
+color:cornflowerblue;
+text-align: center;
+	font-family: "Helvetica";
+		}
+		h4 {
+			font-family: "Helvetica";
+			text-align: center;
+				color:darkgoldenrod
+		}
+		li {text-align: justify;
+	font-family: "Helvetica";
+	font-size: 15px;}
+	
+		/* Estilos del menú */
+    nav {
+      background-color:darkblue;
+      padding: 10px;
+      text-align:right;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      font-family: sans-serif;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color:darkkhaki; /* color al pasar el mouse */
+    }
+		 .contenedor {
+      display: flex;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .columna {
+      flex: 1; /* las columnas se reparten el espacio */
+      padding: 30px;
+      background-color: #f0f0f0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+  </style>
+<h4 id="fecha"></h4>
+	
+
+<script>
+  const fecha = new Date();
+  document.getElementById("fecha").innerHTML = fecha.toLocaleString();
+</script>
+</head>
+
+<body>
+	<nav>
+   <a href="index.html">Inicio</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="Servicos_PEP.html">Servicios</a>
+  </nav>
+	
+	<h1>Servicios</h1>
+	<h4>Ofrecemos soluciones en soldadura, fabricación y reparación de estructuras navales en acero inoxidable y aluminio, con la experiencia y calidad que nos respaldan.</h4>
+	
+	
+	<div class="contenedor">
+    <div class="columna">
+      <center><img src="IMG_3138.JPG" width="300" height="230" alt=""/></center> </div>
+    <div class="columna">
+      <center><img src="IMG_3137.JPG" width="300" height="230" alt=""/></center></div>
+	  <div class="columna">
+	  <center><img src="IMG_3141.JPG" width="300" height="230" alt=""/></center> </div>
+  </div>
+	
+	<div class="contenedor">
+    <div class="columna">
+     <h2>Fabricación de estructuras navales:</h2>
+      <p>Diseño y construcción a medida en acero inoxidable y aluminio para embarcaciones, plataformas y componentes marítimos.</p>
+    </div>
+    <div class="columna">
+     <h2>Modificación y adaptación:</h2>
+		<p> Ajustamos, reforzamos o reconvertimos estructuras existentes para nuevas funciones o para cumplir nuevos requerimientos.</p></div>
+
+		  </div>
+		
+	<div class="contenedor">
+    <div class="columna">
+     <h2>Reparación y mantenimiento especializado:</h2>
+      <p>Intervenciones precisas en soldadura para prolongar la vida útil de piezas expuestas a ambientes corrosivos.</p>
+    </div>
+    <div class="columna">
+     <h2>Proyectos a la medida:</h2>
+		<p> Soluciones integrales para necesidades únicas del sector marítimo y costero, desde prototipos hasta series pequeñas.</p>
+
+		  </div>
+ 
+ 
+</body>
+</html>

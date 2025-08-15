@@ -1,0 +1,103 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Untitled Document</title>
+	<style>
+    body {
+
+      margin: 20px;
+      padding: 20px;
+	border:double;
+	border-color: darksalmon;
+		}
+	h1 {text-align:center;
+	font-family: "Helvetica";
+	font-style: normal;
+		font-size: 50px;
+		color:
+	
+}
+p {text-align: justify;
+	font-family: "Helvetica";
+	font-size: 20px;
+}
+h2 {text-align: center;
+color:cadetblue;
+font-family: "Helvetica"
+}
+h3 {
+color:cornflowerblue;
+text-align:left;
+	font-family: "Helvetica";
+		}
+		h4 {
+			font-family: "Helvetica";
+			text-align: center;
+				color:darkgoldenrod
+		}
+		li {text-align: justify;
+	font-family: "Helvetica";
+	font-size: 15px;}
+	
+		/* Estilos del menú */
+    nav {
+      background-color:darkblue;
+      padding: 10px;
+      text-align:right;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      font-family: sans-serif;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color:darkkhaki; /* color al pasar el mouse */
+    }
+		 .contenedor {
+      display: flex;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .columna {
+      flex: 1; /* las columnas se reparten el espacio */
+      padding: 20px;
+      background-color: #f0f0f0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+  </style>
+<h4 id="fecha"></h4>
+	
+
+<script>
+  const fecha = new Date();
+  document.getElementById("fecha").innerHTML = fecha.toLocaleString();
+</script>
+</head>
+
+<body>
+	<nav>
+   <a href="index.html">Inicio</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="Servicos_PEP.html">Servicios</a>	
+  </nav>
+	
+	<img src="banner-01.jpg" width="1250" height="154" alt=""/>
+<h2>Hablemos de tu próximo proyecto</h2>
+	<h4>¿Listo para darle forma a tu estructura naval? En Proyectos y Estructuras del Pacífico estamos preparados para escuchar tu necesidad y convertirla en una solución sólida.</h4>
+	
+	<h3>Ubicacion:</h3>
+	<li> Nigromante 127, Alisos Reforma, 22830 Ensenada, B.C.</li>
+	<h3>Horario:</h3>
+	<li>lu - sa  8:00 am - 4:00pm</li>
+	<h3>Telefono:</h3>
+	<li>646 156 7051</li>
+</body>
+</html>
